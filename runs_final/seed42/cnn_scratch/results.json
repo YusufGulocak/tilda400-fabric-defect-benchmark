@@ -1,0 +1,114 @@
+{
+  "model": "cnn_scratch",
+  "title": "CNN (sıfırdan)",
+  "arch": "efficientnet_b0",
+  "pretrained": false,
+  "params_m": 4.013953,
+  "best_epoch": 21,
+  "val_macro_f1": 0.5810256981967498,
+  "hparams": {
+    "epochs": 40,
+    "patience": 40,
+    "warmup_epochs": 2,
+    "batch_size": 32,
+    "lr": 0.001,
+    "weight_decay": 0.05,
+    "loss": "weighted_ce",
+    "img_size": 224,
+    "seed": 42
+  },
+  "classes": [
+    "good",
+    "hole",
+    "objects",
+    "oil spot",
+    "thread error"
+  ],
+  "test": {
+    "accuracy": 0.9365808823529411,
+    "macro_f1": 0.6022918019653094,
+    "macro_precision": 0.6621153612331682,
+    "macro_recall": 0.5712251528566048,
+    "per_class": {
+      "good": {
+        "precision": 0.9678391959798995,
+        "recall": 0.992442459635864,
+        "f1": 0.9799864314789688,
+        "support": 2911
+      },
+      "hole": {
+        "precision": 0.41509433962264153,
+        "recall": 0.4,
+        "f1": 0.4074074074074074,
+        "support": 55
+      },
+      "objects": {
+        "precision": 0.7659574468085106,
+        "recall": 0.5142857142857142,
+        "f1": 0.6153846153846154,
+        "support": 140
+      },
+      "oil spot": {
+        "precision": 0.6444444444444445,
+        "recall": 0.3493975903614458,
+        "f1": 0.453125,
+        "support": 83
+      },
+      "thread error": {
+        "precision": 0.5172413793103449,
+        "recall": 0.6,
+        "f1": 0.5555555555555556,
+        "support": 75
+      }
+    },
+    "confusion_matrix": [
+      [
+        2889,
+        0,
+        11,
+        3,
+        8
+      ],
+      [
+        5,
+        22,
+        3,
+        0,
+        25
+      ],
+      [
+        28,
+        22,
+        72,
+        10,
+        8
+      ],
+      [
+        50,
+        0,
+        3,
+        29,
+        1
+      ],
+      [
+        13,
+        9,
+        5,
+        3,
+        45
+      ]
+    ]
+  },
+  "inference": {
+    "device": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+    "amp": true,
+    "bs1": {
+      "ms_per_image": 9.026949992403388,
+      "fps": 110.77938848022289
+    },
+    "bs32": {
+      "ms_per_image": 0.6918828148627654,
+      "fps": 1445.331461511079
+    }
+  }
+}

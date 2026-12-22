@@ -1,0 +1,25 @@
+# ortam
+.venv/
+__pycache__/
+*.pyc
+
+# veri seti (yeniden dağıtılmaz; README'deki gibi indirilir)
+archive (2)/
+kaggle/
+
+# telifli makaleler ve teslim edilmemiş rapor metinleri
+Makaleler/
+tez_taslak/
+hoca_raporu.md
+
+# model ağırlıkları (hibrit 102 MB > GitHub sınırı)
+*.pt
+
+# ön denemeler (final tabloya girmez) ve geçici dosyalar
+runs/
+runs_seed1/
+preds_log.txt
+
+# kişisel asistan ayarları
+.claude/
+CLAUDE.md

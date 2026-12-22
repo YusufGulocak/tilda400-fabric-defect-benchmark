@@ -1,0 +1,114 @@
+{
+  "model": "cnn_transfer",
+  "title": "CNN (transfer)",
+  "arch": "efficientnet_b0",
+  "pretrained": true,
+  "params_m": 4.013953,
+  "best_epoch": 32,
+  "val_macro_f1": 0.7597788561317216,
+  "hparams": {
+    "epochs": 40,
+    "patience": 40,
+    "warmup_epochs": 2,
+    "batch_size": 32,
+    "lr": 0.0003,
+    "weight_decay": 0.05,
+    "loss": "weighted_ce",
+    "img_size": 224,
+    "seed": 2
+  },
+  "classes": [
+    "good",
+    "hole",
+    "objects",
+    "oil spot",
+    "thread error"
+  ],
+  "test": {
+    "accuracy": 0.9564950980392157,
+    "macro_f1": 0.7353387721701331,
+    "macro_precision": 0.7933726238852374,
+    "macro_recall": 0.7061103221793831,
+    "per_class": {
+      "good": {
+        "precision": 0.9757820383451059,
+        "recall": 0.9965647543799382,
+        "f1": 0.9860639021074099,
+        "support": 2911
+      },
+      "hole": {
+        "precision": 0.581081081081081,
+        "recall": 0.7818181818181819,
+        "f1": 0.6666666666666666,
+        "support": 55
+      },
+      "objects": {
+        "precision": 0.91,
+        "recall": 0.65,
+        "f1": 0.7583333333333333,
+        "support": 140
+      },
+      "oil spot": {
+        "precision": 0.8333333333333334,
+        "recall": 0.5421686746987951,
+        "f1": 0.656934306569343,
+        "support": 83
+      },
+      "thread error": {
+        "precision": 0.6666666666666666,
+        "recall": 0.56,
+        "f1": 0.6086956521739131,
+        "support": 75
+      }
+    },
+    "confusion_matrix": [
+      [
+        2901,
+        0,
+        6,
+        0,
+        4
+      ],
+      [
+        1,
+        43,
+        0,
+        0,
+        11
+      ],
+      [
+        31,
+        4,
+        91,
+        8,
+        6
+      ],
+      [
+        36,
+        0,
+        2,
+        45,
+        0
+      ],
+      [
+        4,
+        27,
+        1,
+        1,
+        42
+      ]
+    ]
+  },
+  "inference": {
+    "device": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+    "amp": true,
+    "bs1": {
+      "ms_per_image": 8.442150196060538,
+      "fps": 118.45323487215875
+    },
+    "bs32": {
+      "ms_per_image": 0.6916828206158243,
+      "fps": 1445.7493668986492
+    }
+  }
+}

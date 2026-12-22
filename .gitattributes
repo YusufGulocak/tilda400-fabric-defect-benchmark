@@ -1,0 +1,4 @@
+# veri ve sonuc dosyalari birebir saklansin (tilda_splits.csv md5'i degismesin)
+*.csv -text
+*.json -text
+*.npz binary

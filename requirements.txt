@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn
+pillow
+opencv-python
+timm
+# torch/torchvision (CUDA): pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+matplotlib  # yalnýzca analiz.py grafikleri
+tabulate  # analiz.py markdown tablolarý
+python-docx  # tez_taslak/md2docx.py

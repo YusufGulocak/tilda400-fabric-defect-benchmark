@@ -1,0 +1,114 @@
+{
+  "model": "vit",
+  "title": "Vision Transformer",
+  "arch": "vit_tiny_patch16_224",
+  "pretrained": true,
+  "params_m": 5.525381,
+  "best_epoch": 18,
+  "val_macro_f1": 0.7238817593667223,
+  "hparams": {
+    "epochs": 40,
+    "patience": 40,
+    "warmup_epochs": 2,
+    "batch_size": 64,
+    "lr": 0.0001,
+    "weight_decay": 0.05,
+    "loss": "weighted_ce",
+    "img_size": 224,
+    "seed": 1
+  },
+  "classes": [
+    "good",
+    "hole",
+    "objects",
+    "oil spot",
+    "thread error"
+  ],
+  "test": {
+    "accuracy": 0.9393382352941176,
+    "macro_f1": 0.6232998248993467,
+    "macro_precision": 0.670989860952137,
+    "macro_recall": 0.6316740761938661,
+    "per_class": {
+      "good": {
+        "precision": 0.9769256871394638,
+        "recall": 0.9890072140158022,
+        "f1": 0.9829293274155002,
+        "support": 2911
+      },
+      "hole": {
+        "precision": 0.3728813559322034,
+        "recall": 0.8,
+        "f1": 0.5086705202312138,
+        "support": 55
+      },
+      "objects": {
+        "precision": 0.8539325842696629,
+        "recall": 0.5428571428571428,
+        "f1": 0.6637554585152838,
+        "support": 140
+      },
+      "oil spot": {
+        "precision": 0.8387096774193549,
+        "recall": 0.6265060240963856,
+        "f1": 0.7172413793103448,
+        "support": 83
+      },
+      "thread error": {
+        "precision": 0.3125,
+        "recall": 0.2,
+        "f1": 0.24390243902439024,
+        "support": 75
+      }
+    },
+    "confusion_matrix": [
+      [
+        2879,
+        13,
+        11,
+        5,
+        3
+      ],
+      [
+        1,
+        44,
+        1,
+        0,
+        9
+      ],
+      [
+        35,
+        4,
+        76,
+        4,
+        21
+      ],
+      [
+        30,
+        0,
+        1,
+        52,
+        0
+      ],
+      [
+        2,
+        57,
+        0,
+        1,
+        15
+      ]
+    ]
+  },
+  "inference": {
+    "device": "Tesla T4",
+    "amp": true,
+    "bs1": {
+      "ms_per_image": 6.678792500679265,
+      "fps": 149.72766407974126
+    },
+    "bs32": {
+      "ms_per_image": 0.43428895313013527,
+      "fps": 2302.6144063589586
+    }
+  }
+}

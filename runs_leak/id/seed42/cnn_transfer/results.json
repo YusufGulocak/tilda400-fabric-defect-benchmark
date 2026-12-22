@@ -1,0 +1,114 @@
+{
+  "model": "cnn_transfer",
+  "title": "CNN (transfer)",
+  "arch": "efficientnet_b0",
+  "pretrained": true,
+  "params_m": 4.013953,
+  "best_epoch": 40,
+  "val_macro_f1": 0.8647706827346313,
+  "hparams": {
+    "epochs": 40,
+    "patience": 40,
+    "warmup_epochs": 2,
+    "batch_size": 32,
+    "lr": 0.0003,
+    "weight_decay": 0.05,
+    "loss": "weighted_ce",
+    "img_size": 224,
+    "seed": 42
+  },
+  "classes": [
+    "good",
+    "hole",
+    "objects",
+    "oil spot",
+    "thread error"
+  ],
+  "test": {
+    "accuracy": 0.9729166666666667,
+    "macro_f1": 0.8502549587706498,
+    "macro_precision": 0.8796653221914459,
+    "macro_recall": 0.8255978745838652,
+    "per_class": {
+      "good": {
+        "precision": 0.9845846417356552,
+        "recall": 0.9928036845135291,
+        "f1": 0.9886770818403325,
+        "support": 3474
+      },
+      "hole": {
+        "precision": 0.8666666666666667,
+        "recall": 0.78,
+        "f1": 0.8210526315789474,
+        "support": 50
+      },
+      "objects": {
+        "precision": 0.8782608695652174,
+        "recall": 0.7890625,
+        "f1": 0.831275720164609,
+        "support": 128
+      },
+      "oil spot": {
+        "precision": 0.875,
+        "recall": 0.7291666666666666,
+        "f1": 0.7954545454545454,
+        "support": 96
+      },
+      "thread error": {
+        "precision": 0.7938144329896907,
+        "recall": 0.8369565217391305,
+        "f1": 0.8148148148148148,
+        "support": 92
+      }
+    },
+    "confusion_matrix": [
+      [
+        3449,
+        1,
+        7,
+        7,
+        10
+      ],
+      [
+        1,
+        39,
+        1,
+        1,
+        8
+      ],
+      [
+        22,
+        2,
+        101,
+        2,
+        1
+      ],
+      [
+        22,
+        1,
+        2,
+        70,
+        1
+      ],
+      [
+        9,
+        2,
+        4,
+        0,
+        77
+      ]
+    ]
+  },
+  "inference": {
+    "device": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+    "amp": true,
+    "bs1": {
+      "ms_per_image": 10.171449976041913,
+      "fps": 98.31439985011232
+    },
+    "bs32": {
+      "ms_per_image": 0.7095859400578775,
+      "fps": 1409.2725680534693
+    }
+  }
+}

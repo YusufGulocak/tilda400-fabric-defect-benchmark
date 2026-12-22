@@ -1,0 +1,50 @@
+CNN (transfer) (efficientnet_b0) | cuda | batch 32 | lr 0.0003 | loss weighted_ce
+epoch   1/40  loss 1.8356  val_macro_f1 0.4908  val_acc 0.9011  180 sn  *
+epoch   2/40  loss 0.8267  val_macro_f1 0.6342  val_acc 0.9466  95 sn  *
+epoch   3/40  loss 0.6176  val_macro_f1 0.6764  val_acc 0.9516  67 sn  *
+epoch   4/40  loss 0.5070  val_macro_f1 0.8051  val_acc 0.9643  65 sn  *
+epoch   5/40  loss 0.4123  val_macro_f1 0.8225  val_acc 0.9680  61 sn  *
+epoch   6/40  loss 0.3676  val_macro_f1 0.7732  val_acc 0.9526  58 sn
+epoch   7/40  loss 0.3640  val_macro_f1 0.8351  val_acc 0.9669  59 sn  *
+epoch   8/40  loss 0.3039  val_macro_f1 0.8567  val_acc 0.9708  60 sn  *
+epoch   9/40  loss 0.2678  val_macro_f1 0.8674  val_acc 0.9734  60 sn  *
+epoch  10/40  loss 0.2586  val_macro_f1 0.8223  val_acc 0.9706  62 sn
+epoch  11/40  loss 0.2270  val_macro_f1 0.8352  val_acc 0.9688  63 sn
+epoch  12/40  loss 0.2107  val_macro_f1 0.8683  val_acc 0.9750  98 sn  *
+epoch  13/40  loss 0.1963  val_macro_f1 0.8772  val_acc 0.9766  88 sn  *
+epoch  14/40  loss 0.1656  val_macro_f1 0.8699  val_acc 0.9753  62 sn
+epoch  15/40  loss 0.1648  val_macro_f1 0.8764  val_acc 0.9758  61 sn
+epoch  16/40  loss 0.1388  val_macro_f1 0.8793  val_acc 0.9766  59 sn  *
+epoch  17/40  loss 0.1302  val_macro_f1 0.8858  val_acc 0.9784  61 sn  *
+epoch  18/40  loss 0.1089  val_macro_f1 0.8812  val_acc 0.9763  62 sn
+epoch  19/40  loss 0.1028  val_macro_f1 0.8764  val_acc 0.9758  59 sn
+epoch  20/40  loss 0.0866  val_macro_f1 0.9121  val_acc 0.9823  60 sn  *
+epoch  21/40  loss 0.0842  val_macro_f1 0.9014  val_acc 0.9805  61 sn
+epoch  22/40  loss 0.0631  val_macro_f1 0.8882  val_acc 0.9750  60 sn
+epoch  23/40  loss 0.0533  val_macro_f1 0.8987  val_acc 0.9794  60 sn
+epoch  24/40  loss 0.0394  val_macro_f1 0.8919  val_acc 0.9802  60 sn
+epoch  25/40  loss 0.0534  val_macro_f1 0.8943  val_acc 0.9776  62 sn
+epoch  26/40  loss 0.0339  val_macro_f1 0.9035  val_acc 0.9810  63 sn
+epoch  27/40  loss 0.0281  val_macro_f1 0.8962  val_acc 0.9794  60 sn
+epoch  28/40  loss 0.0237  val_macro_f1 0.9014  val_acc 0.9805  59 sn
+epoch  29/40  loss 0.0238  val_macro_f1 0.9035  val_acc 0.9800  60 sn
+epoch  30/40  loss 0.0156  val_macro_f1 0.9027  val_acc 0.9800  61 sn
+epoch  31/40  loss 0.0161  val_macro_f1 0.9061  val_acc 0.9813  65 sn
+epoch  32/40  loss 0.0192  val_macro_f1 0.9200  val_acc 0.9826  61 sn  *
+epoch  33/40  loss 0.0068  val_macro_f1 0.9114  val_acc 0.9818  61 sn
+epoch  34/40  loss 0.0078  val_macro_f1 0.9066  val_acc 0.9813  76 sn
+epoch  35/40  loss 0.0070  val_macro_f1 0.9158  val_acc 0.9823  65 sn
+epoch  36/40  loss 0.0129  val_macro_f1 0.9168  val_acc 0.9826  68 sn
+epoch  37/40  loss 0.0127  val_macro_f1 0.9106  val_acc 0.9813  64 sn
+epoch  38/40  loss 0.0146  val_macro_f1 0.9141  val_acc 0.9818  71 sn
+epoch  39/40  loss 0.0105  val_macro_f1 0.9150  val_acc 0.9818  66 sn
+epoch  40/40  loss 0.0054  val_macro_f1 0.9175  val_acc 0.9820  62 sn
+
+TEST  acc 0.9831  macro_f1 0.9158  precision 0.9402  recall 0.8939
+HIZ   15.28 ms/görüntü (batch 1), 1306 FPS (batch 32), NVIDIA GeForce RTX 3050 Ti Laptop GPU
+              good  hole  objects  oil spot  thread error
+good          3460     2        6         4             3
+hole             3    45        0         0             2
+objects         17     0      107         2             0
+oil spot         9     0        0        86             0
+thread error    12     2        2         1            77

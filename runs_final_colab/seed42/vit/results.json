@@ -1,0 +1,114 @@
+{
+  "model": "vit",
+  "title": "Vision Transformer",
+  "arch": "vit_tiny_patch16_224",
+  "pretrained": true,
+  "params_m": 5.525381,
+  "best_epoch": 23,
+  "val_macro_f1": 0.7078270593654008,
+  "hparams": {
+    "epochs": 40,
+    "patience": 40,
+    "warmup_epochs": 2,
+    "batch_size": 64,
+    "lr": 0.0001,
+    "weight_decay": 0.05,
+    "loss": "weighted_ce",
+    "img_size": 224,
+    "seed": 42
+  },
+  "classes": [
+    "good",
+    "hole",
+    "objects",
+    "oil spot",
+    "thread error"
+  ],
+  "test": {
+    "accuracy": 0.9518995098039216,
+    "macro_f1": 0.7316250323372131,
+    "macro_precision": 0.7623217372540678,
+    "macro_recall": 0.7188201003275192,
+    "per_class": {
+      "good": {
+        "precision": 0.9755932203389831,
+        "recall": 0.9886636894537959,
+        "f1": 0.9820849684354206,
+        "support": 2911
+      },
+      "hole": {
+        "precision": 0.6060606060606061,
+        "recall": 0.7272727272727273,
+        "f1": 0.6611570247933884,
+        "support": 55
+      },
+      "objects": {
+        "precision": 0.8571428571428571,
+        "recall": 0.6857142857142857,
+        "f1": 0.7619047619047619,
+        "support": 140
+      },
+      "oil spot": {
+        "precision": 0.6981132075471698,
+        "recall": 0.4457831325301205,
+        "f1": 0.5441176470588235,
+        "support": 83
+      },
+      "thread error": {
+        "precision": 0.6746987951807228,
+        "recall": 0.7466666666666667,
+        "f1": 0.7088607594936709,
+        "support": 75
+      }
+    },
+    "confusion_matrix": [
+      [
+        2878,
+        4,
+        10,
+        10,
+        9
+      ],
+      [
+        1,
+        40,
+        0,
+        0,
+        14
+      ],
+      [
+        27,
+        8,
+        96,
+        5,
+        4
+      ],
+      [
+        42,
+        0,
+        4,
+        37,
+        0
+      ],
+      [
+        2,
+        14,
+        2,
+        1,
+        56
+      ]
+    ]
+  },
+  "inference": {
+    "device": "Tesla T4",
+    "amp": true,
+    "bs1": {
+      "ms_per_image": 6.730045999802314,
+      "fps": 148.58739450359977
+    },
+    "bs32": {
+      "ms_per_image": 0.43473024999940435,
+      "fps": 2300.2770108621844
+    }
+  }
+}

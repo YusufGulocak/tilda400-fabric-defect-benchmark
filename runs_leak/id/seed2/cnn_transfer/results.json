@@ -1,0 +1,114 @@
+{
+  "model": "cnn_transfer",
+  "title": "CNN (transfer)",
+  "arch": "efficientnet_b0",
+  "pretrained": true,
+  "params_m": 4.013953,
+  "best_epoch": 29,
+  "val_macro_f1": 0.8718188791887537,
+  "hparams": {
+    "epochs": 40,
+    "patience": 40,
+    "warmup_epochs": 2,
+    "batch_size": 32,
+    "lr": 0.0003,
+    "weight_decay": 0.05,
+    "loss": "weighted_ce",
+    "img_size": 224,
+    "seed": 2
+  },
+  "classes": [
+    "good",
+    "hole",
+    "objects",
+    "oil spot",
+    "thread error"
+  ],
+  "test": {
+    "accuracy": 0.97578125,
+    "macro_f1": 0.8700435945041717,
+    "macro_precision": 0.8997500354017856,
+    "macro_recall": 0.8442963489649822,
+    "per_class": {
+      "good": {
+        "precision": 0.9857183661810911,
+        "recall": 0.9933793897524468,
+        "f1": 0.9895340501792115,
+        "support": 3474
+      },
+      "hole": {
+        "precision": 0.9090909090909091,
+        "recall": 0.8,
+        "f1": 0.851063829787234,
+        "support": 50
+      },
+      "objects": {
+        "precision": 0.8823529411764706,
+        "recall": 0.8203125,
+        "f1": 0.8502024291497976,
+        "support": 128
+      },
+      "oil spot": {
+        "precision": 0.9024390243902439,
+        "recall": 0.7708333333333334,
+        "f1": 0.8314606741573034,
+        "support": 96
+      },
+      "thread error": {
+        "precision": 0.8191489361702128,
+        "recall": 0.8369565217391305,
+        "f1": 0.8279569892473119,
+        "support": 92
+      }
+    },
+    "confusion_matrix": [
+      [
+        3451,
+        2,
+        8,
+        7,
+        6
+      ],
+      [
+        0,
+        40,
+        1,
+        0,
+        9
+      ],
+      [
+        21,
+        0,
+        105,
+        1,
+        1
+      ],
+      [
+        20,
+        0,
+        1,
+        74,
+        1
+      ],
+      [
+        9,
+        2,
+        4,
+        0,
+        77
+      ]
+    ]
+  },
+  "inference": {
+    "device": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+    "amp": true,
+    "bs1": {
+      "ms_per_image": 11.055650189518929,
+      "fps": 90.45148705482998
+    },
+    "bs32": {
+      "ms_per_image": 0.7210453113657422,
+      "fps": 1386.8753935947323
+    }
+  }
+}

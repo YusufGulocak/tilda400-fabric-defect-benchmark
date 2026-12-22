@@ -1,0 +1,114 @@
+{
+  "model": "hybrid",
+  "title": "ViT + CNN hibrit",
+  "arch": "coatnet_0_rw_224",
+  "pretrained": true,
+  "params_m": 26.670407,
+  "best_epoch": 26,
+  "val_macro_f1": 0.6860044658071167,
+  "hparams": {
+    "epochs": 40,
+    "patience": 40,
+    "warmup_epochs": 2,
+    "batch_size": 32,
+    "lr": 0.0001,
+    "weight_decay": 0.05,
+    "loss": "weighted_ce",
+    "img_size": 224,
+    "seed": 1
+  },
+  "classes": [
+    "good",
+    "hole",
+    "objects",
+    "oil spot",
+    "thread error"
+  ],
+  "test": {
+    "accuracy": 0.9592524509803921,
+    "macro_f1": 0.769230857050825,
+    "macro_precision": 0.8232644206266692,
+    "macro_recall": 0.7374103090658575,
+    "per_class": {
+      "good": {
+        "precision": 0.9776649746192894,
+        "recall": 0.992442459635864,
+        "f1": 0.984998295260825,
+        "support": 2911
+      },
+      "hole": {
+        "precision": 0.74,
+        "recall": 0.6727272727272727,
+        "f1": 0.7047619047619048,
+        "support": 55
+      },
+      "objects": {
+        "precision": 0.828125,
+        "recall": 0.7571428571428571,
+        "f1": 0.7910447761194029,
+        "support": 140
+      },
+      "oil spot": {
+        "precision": 0.8958333333333334,
+        "recall": 0.5180722891566265,
+        "f1": 0.6564885496183206,
+        "support": 83
+      },
+      "thread error": {
+        "precision": 0.6746987951807228,
+        "recall": 0.7466666666666667,
+        "f1": 0.7088607594936709,
+        "support": 75
+      }
+    },
+    "confusion_matrix": [
+      [
+        2889,
+        1,
+        9,
+        4,
+        8
+      ],
+      [
+        1,
+        37,
+        1,
+        0,
+        16
+      ],
+      [
+        27,
+        4,
+        106,
+        0,
+        3
+      ],
+      [
+        33,
+        0,
+        7,
+        43,
+        0
+      ],
+      [
+        5,
+        8,
+        5,
+        1,
+        56
+      ]
+    ]
+  },
+  "inference": {
+    "device": "Tesla T4",
+    "amp": true,
+    "bs1": {
+      "ms_per_image": 12.737188500977936,
+      "fps": 78.51026150105433
+    },
+    "bs32": {
+      "ms_per_image": 2.1038866562435032,
+      "fps": 475.31077638255636
+    }
+  }
+}

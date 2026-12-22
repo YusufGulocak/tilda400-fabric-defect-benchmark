@@ -1,0 +1,114 @@
+{
+  "model": "cnn_scratch",
+  "title": "CNN (sıfırdan)",
+  "arch": "efficientnet_b0",
+  "pretrained": false,
+  "params_m": 4.013953,
+  "best_epoch": 25,
+  "val_macro_f1": 0.5630366142741885,
+  "hparams": {
+    "epochs": 40,
+    "patience": 40,
+    "warmup_epochs": 2,
+    "batch_size": 32,
+    "lr": 0.001,
+    "weight_decay": 0.05,
+    "loss": "weighted_ce",
+    "img_size": 224,
+    "seed": 2
+  },
+  "classes": [
+    "good",
+    "hole",
+    "objects",
+    "oil spot",
+    "thread error"
+  ],
+  "test": {
+    "accuracy": 0.9387254901960784,
+    "macro_f1": 0.6198342631664902,
+    "macro_precision": 0.6762509912647737,
+    "macro_recall": 0.5880925390990991,
+    "per_class": {
+      "good": {
+        "precision": 0.9698391420911529,
+        "recall": 0.9941600824458949,
+        "f1": 0.9818490245971162,
+        "support": 2911
+      },
+      "hole": {
+        "precision": 0.39436619718309857,
+        "recall": 0.509090909090909,
+        "f1": 0.4444444444444444,
+        "support": 55
+      },
+      "objects": {
+        "precision": 0.7252747252747253,
+        "recall": 0.4714285714285714,
+        "f1": 0.5714285714285714,
+        "support": 140
+      },
+      "oil spot": {
+        "precision": 0.6727272727272727,
+        "recall": 0.4457831325301205,
+        "f1": 0.5362318840579711,
+        "support": 83
+      },
+      "thread error": {
+        "precision": 0.6190476190476191,
+        "recall": 0.52,
+        "f1": 0.5652173913043478,
+        "support": 75
+      }
+    },
+    "confusion_matrix": [
+      [
+        2894,
+        1,
+        5,
+        8,
+        3
+      ],
+      [
+        2,
+        28,
+        8,
+        0,
+        17
+      ],
+      [
+        33,
+        29,
+        66,
+        8,
+        4
+      ],
+      [
+        43,
+        0,
+        3,
+        37,
+        0
+      ],
+      [
+        12,
+        13,
+        9,
+        2,
+        39
+      ]
+    ]
+  },
+  "inference": {
+    "device": "NVIDIA GeForce RTX 3050 Ti Laptop GPU",
+    "amp": true,
+    "bs1": {
+      "ms_per_image": 20.117750158533454,
+      "fps": 49.707347597008734
+    },
+    "bs32": {
+      "ms_per_image": 0.6856749969301745,
+      "fps": 1458.4168949970253
+    }
+  }
+}

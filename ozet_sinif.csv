@@ -1,0 +1,8 @@
+protokol,model,saglam,delik,cisim,yag,iplik
+final,cnn_scratch,0.981,0.377,0.554,0.481,0.569
+final,cnn_transfer,0.985,0.677,0.755,0.649,0.618
+final,vit,0.982,0.594,0.709,0.627,0.532
+final,hybrid,0.981,0.618,0.688,0.564,0.648
+final,vim,0.982,0.594,0.656,0.51,0.624
+sizinti_id,cnn_transfer,0.989,0.841,0.843,0.819,0.816
+sizinti_random,cnn_transfer,0.992,0.893,0.888,0.906,0.88

@@ -1,0 +1,51 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+CNN (transfer) (efficientnet_b0) | cuda | batch 32 | lr 0.0003 | loss weighted_ce
+epoch   1/40  loss 1.7233  val_macro_f1 0.4772  val_acc 0.8836  152 sn  *
+epoch   2/40  loss 0.8478  val_macro_f1 0.6256  val_acc 0.9445  64 sn  *
+epoch   3/40  loss 0.6572  val_macro_f1 0.7165  val_acc 0.9534  57 sn  *
+epoch   4/40  loss 0.5126  val_macro_f1 0.6997  val_acc 0.9539  57 sn
+epoch   5/40  loss 0.4425  val_macro_f1 0.7854  val_acc 0.9625  59 sn  *
+epoch   6/40  loss 0.3946  val_macro_f1 0.8061  val_acc 0.9656  60 sn  *
+epoch   7/40  loss 0.3552  val_macro_f1 0.7402  val_acc 0.9547  61 sn
+epoch   8/40  loss 0.3024  val_macro_f1 0.7963  val_acc 0.9661  61 sn
+epoch   9/40  loss 0.2770  val_macro_f1 0.7932  val_acc 0.9630  58 sn
+epoch  10/40  loss 0.2623  val_macro_f1 0.8049  val_acc 0.9672  58 sn
+epoch  11/40  loss 0.2202  val_macro_f1 0.8310  val_acc 0.9711  63 sn  *
+epoch  12/40  loss 0.2115  val_macro_f1 0.8034  val_acc 0.9672  59 sn
+epoch  13/40  loss 0.1857  val_macro_f1 0.8170  val_acc 0.9661  60 sn
+epoch  14/40  loss 0.1764  val_macro_f1 0.8505  val_acc 0.9727  59 sn  *
+epoch  15/40  loss 0.1499  val_macro_f1 0.8433  val_acc 0.9721  59 sn
+epoch  16/40  loss 0.1289  val_macro_f1 0.8568  val_acc 0.9734  58 sn  *
+epoch  17/40  loss 0.1267  val_macro_f1 0.8249  val_acc 0.9716  58 sn
+epoch  18/40  loss 0.1170  val_macro_f1 0.8538  val_acc 0.9747  99 sn
+epoch  19/40  loss 0.0925  val_macro_f1 0.8271  val_acc 0.9695  61 sn
+epoch  20/40  loss 0.0692  val_macro_f1 0.8485  val_acc 0.9727  71 sn
+epoch  21/40  loss 0.0782  val_macro_f1 0.8350  val_acc 0.9708  67 sn
+epoch  22/40  loss 0.0666  val_macro_f1 0.8671  val_acc 0.9763  62 sn  *
+epoch  23/40  loss 0.0515  val_macro_f1 0.8277  val_acc 0.9695  62 sn
+epoch  24/40  loss 0.0495  val_macro_f1 0.8584  val_acc 0.9742  62 sn
+epoch  25/40  loss 0.0550  val_macro_f1 0.8123  val_acc 0.9706  62 sn
+epoch  26/40  loss 0.0394  val_macro_f1 0.8377  val_acc 0.9727  61 sn
+epoch  27/40  loss 0.0313  val_macro_f1 0.8561  val_acc 0.9742  60 sn
+epoch  28/40  loss 0.0229  val_macro_f1 0.8484  val_acc 0.9734  60 sn
+epoch  29/40  loss 0.0254  val_macro_f1 0.8718  val_acc 0.9766  60 sn  *
+epoch  30/40  loss 0.0207  val_macro_f1 0.8589  val_acc 0.9747  62 sn
+epoch  31/40  loss 0.0188  val_macro_f1 0.8542  val_acc 0.9760  59 sn
+epoch  32/40  loss 0.0105  val_macro_f1 0.8641  val_acc 0.9763  59 sn
+epoch  33/40  loss 0.0068  val_macro_f1 0.8523  val_acc 0.9745  62 sn
+epoch  34/40  loss 0.0162  val_macro_f1 0.8594  val_acc 0.9742  67 sn
+epoch  35/40  loss 0.0143  val_macro_f1 0.8595  val_acc 0.9753  59 sn
+epoch  36/40  loss 0.0126  val_macro_f1 0.8574  val_acc 0.9745  60 sn
+epoch  37/40  loss 0.0091  val_macro_f1 0.8589  val_acc 0.9745  59 sn
+epoch  38/40  loss 0.0095  val_macro_f1 0.8642  val_acc 0.9760  61 sn
+epoch  39/40  loss 0.0094  val_macro_f1 0.8598  val_acc 0.9750  60 sn
+epoch  40/40  loss 0.0102  val_macro_f1 0.8690  val_acc 0.9766  60 sn
+
+TEST  acc 0.9758  macro_f1 0.8700  precision 0.8998  recall 0.8443
+HIZ   11.06 ms/görüntü (batch 1), 1387 FPS (batch 32), NVIDIA GeForce RTX 3050 Ti Laptop GPU
+              good  hole  objects  oil spot  thread error
+good          3451     2        8         7             6
+hole             0    40        1         0             9
+objects         21     0      105         1             1
+oil spot        20     0        1        74             1
+thread error     9     2        4         0            77
